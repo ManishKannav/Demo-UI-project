@@ -1,8 +1,13 @@
 import React from 'react'
+import Rightcard from './Rightcard'
 
-const RightContent = () => {
+const RightContent = (props) => {
   return (
-    <div className='h-full w-3/4 bg-blue-600'> </div>
+    <div id='right' className='h-full w-2/3 flex flex-nowrap p-4 gap-10 rounded-4xl overflow-x-auto'>
+     {props.users.map(function(elem,idx){
+return <Rightcard key={idx} id={idx}img={elem.img} tag={elem.tag} />
+     })}  
+      </div>
   )
 }
 
